@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group>
+        <item android:id="@+id/nav_election"
+            android:icon="@drawable/ic_election"
+            android:title="Elections"
+
+            />
+        <item android:id="@+id/nav_vote"
+            android:icon="@drawable/ic_vote"
+            android:title="Votes" />
+        <item android:id="@+id/nav_result"
+            android:icon="@drawable/ic_result"
+            android:title="Results"
+
+            />
+    </group>
+    <item
+        android:id="@+id/separator"
+        android:title=""
+        android:enabled="false"
+        app:actionLayout="@layout/menu_separator"
+        />
+
+    <group android:id="@+id/group_menu">
+        <item android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_profile"
+            android:title="Profile" />
+
+        <item android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Logout" />
+    </group>
+
+</menu>

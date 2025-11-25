@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Votes"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#cd1226"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View your votes here"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp" />
+
+        <!-- Statut du vote -->
+        <TextView
+            android:id="@+id/tvVoteStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- Détails du vote (visible seulement si l'utilisateur a voté) -->
+        <LinearLayout
+            android:id="@+id/voteDetailsLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/candidate_item_background"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvCandidateName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Candidate Name"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#cd1226" />
+
+            <TextView
+                android:id="@+id/tvElectionType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Type of election"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/tvBiography"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Biography"
+                android:textSize="14sp"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:id="@+id/tvObjectives"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Goals"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:id="@+id/tvProgram"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Program"
+                android:textSize="14sp"
+                android:layout_marginTop="12dp" />
+
+            <!-- Section pour re-voter ou modifier (optionnel) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚠️ You cannot change your vote"
+                android:textSize="12sp"
+                android:textColor="#FF9800"
+                android:textStyle="italic"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:padding="8dp"
+                android:background="#FFF3E0" />
+
+        </LinearLayout>
+
+        <!-- Message d'information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="To vote, go to the 'Elections' section"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:padding="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

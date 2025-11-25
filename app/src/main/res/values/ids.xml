@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="voteDetailsLayout" type="id" />
+    <item name="tvElectionType" type="id" />
+    <item name="tvVoteStatus" type="id" />
+    <item name="tv_forgot_password" type="id" />
+    <item name="btn_how_to_vote" type="id" />
+    <item name="btn_voting_impact" type="id" />
+    <item name="btn_get_help" type="id" />
+    <item name="card_how_to_vote" type="id" />
+    <item name="card_voting_impact" type="id" />
+    <item name="card_get_help" type="id" />
+    <item name="nav_home" type="id" />
+    <item name="videoView" type="id" />
+</resources>
